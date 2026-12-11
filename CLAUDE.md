@@ -28,3 +28,6 @@ Opening index.html straight from disk also works.
 node -e "global.window={};require('./data/library.js');for(const g of window.LIBRARY.goals)console.log(g.id,g.activities.length)"
 In the browser console, `toward.buildSession(toward.LIB.goals[0], {effort:'gentle', where:'home'}, 5)`
 shows what a session would contain.
+
+## Live
+https://mrhattmadethat.github.io/toward/ (GitHub Pages; push to `main` deploys). The repo is public.
